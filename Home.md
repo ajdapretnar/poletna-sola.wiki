@@ -40,3 +40,32 @@ Vrni mi vrednost polja Matrica__Matrix__1999_, v primeru da to polje ni enako 0,
 - Kako razdelimo uporabnike v skupine?
 
 _p.s. Sepal so čašni listi, petal pa venčni._ :smile: 
+
+# Dan 2
+
+**Kaj smo počeli?**
+- Prenesli smo Facebook podatke. (Prijaviš se na Facebook - klikneš trikotnik zgoraj desno - Settings - spodaj po General Account Settings klikneš na 'Download a copy of your Facebook data.'.
+- Pogledali smo si strukturo HTML-ja.
+- Spoznali smo Regexe in jih uporabili v programu.
+- Raziskali smo podatke v Orangeu (Box Plot, Distributions, TimeSeries Add-on: As Timeseries - Aggregate - Line Chart)
+
+Regexi, ki smo jih uporabili:
+`"(.*?) and (.*?) are now friends\.": ("friends", 1)`
+
+(Jaz) in (moj prijatelj) sta sedaj prijatelja\. Torej iščemo ujemanje z nečim nedefiniranim ((.*)) + 'and' + nedefinirano + 'are now friends.' Če se besedilo ujema, dodamo v stolpec 'tags' oznako 'friends' in izluščimo še drugo ujemanje po vrsti. Računalničarji namreč štejemo od ničle, zato smo zraven 'friends' napisali 1. :smile: To oznako damo v stolpec 'objects'.
+
+`"(.*) added a new photo to the album\: ([^.]*)\.(.*)": ("photos", 1)`
+
+Tukaj ujemamo tri neznane stvari. Najprej imamo svoje ime, nato ime albuma (do pike!) in nato še komentar na album. [^.] tale hecko pomeni 'ujemaj mi vse do pike, ampak brez pike'. Nato napišemo piko z \. in nato dodamo še neznan komentar z (.*).
+
+`"(.*) updated (.*)\.": ("update", "")`
+
+Pri tem regexu ne bom izluščili ničesar (če nas recimo nič specifičnega ne zanima), zato napišemo "".
+
+`"(.*) shared a photo to your Timeline\.": ("share", 0)`
+
+Za konec smo našli tudi primer, ko pa želimo izluščiti prvo stvar, ki se ujema. Zato napišemo 0, saj kot smo rekli, računalničarji štejemo od 0.
+
+Več o Regexih najdeš [tukaj](http://regexr.com/).
+
+
