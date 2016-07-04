@@ -48,3 +48,9 @@ Zopet smo vzeli naše Facebook podatke. Tokrat smo želeli pogledati, kaj nam la
 S tako tabelo potem programi lahko operirajo. Npr. če imamo zraven še stolpec s podatki, kdo je napisal kakšno besedilo ali izrekel kakšen stavek, potem lahko na podlagi besedo povemo, čigav stavek je kateri. Npr. Miha je zaljubljen v Ano in jo neprestano omenja. Če se torej v besedilu pogosto pojavlja Ana, je besedilo najverjetneje napisal Miha.
 
 
+**Primerjava klasifikatorjev**
+
+Različni klasifikatorji so primerni za različne podatke! To je zelo pomembno! Ni enega samega najboljšega klasifikatorja. Zato moramo znati oceniti, kateri klasifikator je najprimernejši za naše podatke. Ena takih mer je klasifikacijska točnost, ker merimo razmerje med pravilno napovedanim razredom in številom vseh primerov. Če smo torej pravilno napovedali 4 primere od 5, je torej naša klasifikacijska točnost 4/5 oz. 80%. Poznamo pa še druge mere točnosti, ki jih najdemo v widgetu Test & Score. Napačno klasificirane primere potem pogledamo v Confusion Matrix widgetu (Matrika zmot).
+
+
+
