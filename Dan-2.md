@@ -36,13 +36,18 @@ Za konec smo našli tudi primer, ko pa želimo izluščiti prvo stvar, ki se uje
 Več o Regexih najdeš [tukaj](http://regexr.com/).
 
 
-**Uporaba v Orangeu**
+**Zagon programov iz terminala**
 
-Gremo v našo mapo, kjer imamo shranjene podatke s Facebooka (kjer imamo index.htm). Zraven prilepimo naš program get-facebook-data.py. Držimo shift in v mapi uporabimo desni klik. Odpre se nam meni, kjer izberemo 'Open command window here' (Odpri ukazno okno tukaj). Pojavi se nam črno okno, terminal, kamor vpišemo `python get-facebook-data.py`. Predhodno moramo seveda na svojem računalniku imeti nainštaliran Python, ki pa že pride s programom Orange. Ko pritisnemo Enter, se bo naš program izvedel.
+Gremo v našo mapo, kjer imamo shranjene podatke s Facebooka (kjer imamo index.htm). Zraven prilepimo naš program get-facebook-data.py. Držimo shift in v mapi uporabimo desni klik. Odpre se nam meni, kjer izberemo 'Open command window here' (Odpri ukazno okno tukaj). Pojavi se nam črno okno, terminal, kamor vpišemo `python get-facebook-data.py`. Predhodno moramo seveda na svojem računalniku imeti nainštaliran Python, ki pa že pride s programom Orange. Ko pritisnemo Enter, se bo naš program izvedel. To velja za izvajanje vseh programov s končnico .py.
 
-V mapi se nam pojavi nova datoteka z imenom 'facebook.tab', kjer so shranjeni naši podatki. Odpremo Orange in podatke naložimo v File widget. Pogledamo si jih v Data Table.
+V mapi se nam pojavi nova datoteka z imenom 'facebook.tab', kjer so shranjeni naši podatki.
 
-Box Plot nam recimo lepo pokaže, koliko različnih aktivnosti smo imeli na Facebooku.
+
+**Uporaba podatkov v Orangeu**
+
+Odpremo Orange in podatke _facebook.tab_ naložimo v File widget. V widgetu kliknemo ikono z mapo in se preklikamo do naše datoteke. Če se datoteka pravilno naloži, bomo že v File widgetu videli vse stolpce, ki jih naši podatki vsebujejo. Iz File widgeta potegnemo ven Data Table in ga odpremo. Tako imamo že prvi vpogled v podatke, ki smo jih dobili s Facebooka.
+
+Nadalje bomo podatke vizualizirali. Box Plot nam recimo lepo pokaže, koliko različnih aktivnosti smo imeli na Facebooku.
 
 ![](http://i.imgur.com/kW9hvZl.png)  
 
@@ -51,6 +56,8 @@ Potem sestavimo našo shemo.
 
 ![](http://i.imgur.com/ceVGKMO.png)
 
+
+**Pregled podatkov v času**
 
 In si pogledamo Line Chart, kjer vidimo, kdaj smo dodajali prijatelje, kdaj smo bili na dogodkih, itd. Če smo imeli veliko slik, smo bili recimo na potovanju. Če smo naenkrat dobili veliko prijateljev, smo bili na izmenjavi. Če imamo na en dan v letu izredno veliko komentarjev, lahko sklepamo, da je to naš rojstni dan. In to lahko takoj preverimo! :smile: 
 
