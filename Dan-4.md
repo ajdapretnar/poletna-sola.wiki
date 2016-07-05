@@ -2,8 +2,8 @@
 
 - Risanje mrež za Twitter uporabnike
 - Tekstovno rudarjenje s Twitter widgetom
-- Pregled podatkov v času
 - Napovedovanje avtorja
+- Pregled podatkov v času (nadaljevanje)
 
 
 **Mreže**
