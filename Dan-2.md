@@ -71,12 +71,7 @@ V Line Chart widgetu izberemo 'Add Plot', s čimer se nam pokažejo spremenljivk
 ![](http://i.imgur.com/igxdr2f.png)
 
 
-**Dodatni materiali**
-* Za učenje Pythona: [Codecademy](https://www.codecademy.com/)
-* Za iskanje z API klici po Facebooku: [Facepager](http://www.ls1.ifkw.uni-muenchen.de/personen/wiss_ma/keyling_till/software.html)
-* Za lepši html pogled: [Code Beautify](http://codebeautify.org/htmlviewer/)
-* Za programerske tipe, da lahko iščejo s Pythonom po html dokumentih: [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 
-
+**Opombe**
 _Če vam program ne teče gladko, je verjetno problem v obliki datuma, ki ga imate v vašem html-ju. V programu lahko poiščete vrstico 19, final = datetime.strptime((date + " " + time), "%Y-%B-%d %I:%M%p").strftime("%Y-%m-%d %H:%m"). Prvi izraz s procenti, "%Y-%B-%d %I:%M%p", je v tem primeru potrebno popraviti. Tukaj povemo programu, kako izgleda naš datum. Če je npr. vaš datum zapisan kot 2016-28-June 22:05, morate izraz zamenjati z "%Y-%d-%B %H:%M". Torej obrnemo %d in %B, kar pomeni, da zamenjano dan in mesec, %I spremenimo v %H, kar pomeni, da je ura 22:05 in ne 10:05 kot v ZDA, nato pa še pobrišemo %p, ker nimamo oznak PM ali AM._
 
