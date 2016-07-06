@@ -76,5 +76,15 @@ Za določanje najverjetnejših ocen potrebujemo postopek, ki je nasproten matri�
 
 
 
-**Priporočila v družabnih omrežjih**
+**Raziskovanje mrež**
+S pomočjo Twitter widgeta smo najprej pridobili podatke, ki nas zanimajo. Npr. iščemo soomembne igralcev na evropskem nogometnem prvenstvu Euro2016. Kot poizvedbo navedemo #Euro2016 (ali pa brez hashtaga) in pridobimo podatke. Nato jih s skripto net_twitter.py pretvorimo v mrežo. Seveda moramo skripti podati tudi informacije, katere omembe nas zanimajo. To imamo shranjeno v datoteki euro2016.txt, kjer v vsako vrstico navedemo ime osebe, ki nas zanima.
 
+
+Skripto poženemo s `python net_twitter.py euro2016.tab euro2016.txt name`. Name naj bo ime stolpca iz datoteke euro2016.txt, kjer smo navedli imena igralcev.
+
+
+Dobimo novo datoteko euro2016.net, ki je naša datoteka z mrežo. Naložimo jo v Network File in pogledamo v Network Explorer.
+
+
+
+Dodatne informacije o postopku za pridobivanje podatkov dobite [tukaj](https://github.com/ajdapretnar/poletna-sola/blob/master/Networks/README.networks.md).
