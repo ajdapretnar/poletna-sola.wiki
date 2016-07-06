@@ -74,3 +74,7 @@ Zmotili smo se za 1 oceno, kar pa ni presenetljivo. Imamo namreč premalo podatk
 
 Za določanje najverjetnejših ocen potrebujemo postopek, ki je nasproten matričnemu množenju. Rečemo mu _matrična faktorizacija_ - kot da bi iskali prafaktorje v matriki. S tem iščemo neke bolj abstraktne podatke o uporabnikih (npr. tipične uporabnike ali pa filmske zvrsti). Glede na to potem poskušamo sestaviti najboljši približek originalne matrike, ne da bi poznali končne vrednosti. S približkom dobimo potencialne ocene uporabnika in lahko mu priporočimo film, ki bo najverjetneje ocenjen najvišje.
 
+
+
+**Priporočila v družabnih omrežjih**
+
