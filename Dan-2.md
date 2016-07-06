@@ -52,6 +52,7 @@ Nadalje bomo podatke vizualizirali. Box Plot nam recimo lepo pokaže, koliko raz
 ![](http://i.imgur.com/kW9hvZl.png)  
 
 
+Pogledamo lahko tudi porazdelitev z Distributions widgetom. 
 Potem sestavimo našo shemo.
 
 ![](http://i.imgur.com/ceVGKMO.png)
@@ -59,7 +60,13 @@ Potem sestavimo našo shemo.
 
 **Pregled podatkov v času**
 
-In si pogledamo Line Chart, kjer vidimo, kdaj smo dodajali prijatelje, kdaj smo bili na dogodkih, itd. Če smo imeli veliko slik, smo bili recimo na potovanju. Če smo naenkrat dobili veliko prijateljev, smo bili na izmenjavi. Če imamo na en dan v letu izredno veliko komentarjev, lahko sklepamo, da je to naš rojstni dan. In to lahko takoj preverimo! :smile: 
+Za pregled objav po času uporabimo add-on Timeseries, kjer si ogledamo Line Chart. Zanima nas, recimo, kdaj smo dodajali prijatelje, kdaj smo bili na dogodkih, itd. Zaenkrat Line Chart deluje zgolj z zveznimi vrednostmi, zato v widgetu Continuize izberemo 'One attribute per value' v razdelku 'Multinomial Attributes'. Nato moramo podatke pretvoriti v časovne vrednosti, kar storimo z As Timeseries widgetom. V njem nastavimo stolpec, ki bo naša časovna spremenljivka. Nato želimo naše podatke prešteti po časovnih oknih.
+
+Npr. zanima nas koliko objav smo imeli na dan, koliko stvari smo delili, koliko prijateljev smo dobili. Da lahko preštejemo objave znotraj časovnih okvirjev, uporabimo Aggregate widget, ki združi podatke za definiran okvir. Npr. izberemo 'day', če želimo prikazati podatke za vsak dan posebej. Nato definiramo še funkcijo, po kateri želimo vrednotiti podatke - ker jih želimo prešteti, bo to 'sum'. To naredimo za vse stolpce, ki nas zanimajo. Nato končno pripeljemo podatke v Line Chart.
+
+V Line Chart widgetu izberemo 'Add Plot', s čimer se nam pokažejo spremenljivke, ki jih želimo prikazati. Izberemo recimo 'comment'. Na desni strani že vidimo izris časovne krivulje. Če želimo primerjati dve vrednosti med sabo, jih hkrati izberemo z držanjem gumba Ctrl. Če pa bi radi prikazali več grafov hkrati, pa zopet izberemo 'Add Plot' in izberemo spremenljivko za nov graf.
+
+Časovne premice so zelo zanimive za raziskovanje družabnih omrežij. Npr. če smo imeli v enem obdobju veliko slik, lahko sklepamo, da smo bili recimo na potovanju. Če smo naenkrat dobili veliko prijateljev, smo bili na izmenjavi. Če imamo na en dan v letu izredno veliko komentarjev, lahko sklepamo, da je to naš rojstni dan. In to lahko takoj preverimo! :smile: 
 
 ![](http://i.imgur.com/igxdr2f.png)
 
