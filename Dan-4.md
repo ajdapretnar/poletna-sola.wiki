@@ -98,7 +98,6 @@ Očitno je Donald v zadnjem tednu bolj popularen kot Hillary.
 
 Twitter je zgolj eden izmed widgetov, ki lahko pridobiva podatke. Obstajajo še drugi. Naprimer NY Times zna prenesti novice znanega časnika. Spet se moramo najprej [registrirati](https://developer.nytimes.com/signup). V polje Query vnesemo nekaj kar nas zanima, izberemo časovne omejitve ter prenesemo dokumente. Vsak dokument vsebuje, poleg vsebine, naslova ter ostalih stvari, tudi podatke o državah, ki jih novica omenja. Če nas torej zanima, katere države se pojavljajo prenešenih novicah bi to lahko opazovali s pregledovalnikom dokumentov (Corpus Viewer). Ampak to ni kaj preveč zabavno. Poglejmo jih raje na zemljevidu. Izhod NY Times widgeta povežimo v GeoMap. Opazimo kakšno zanimivo lastnost?
 
-![](http://i.imgur.com/wn87GxB.png)
-
+![](http://i.imgur.com/OSmMELB.png)
 
 
