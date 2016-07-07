@@ -3,7 +3,8 @@
 - Risanje mrež za Twitter uporabnike
 - Tekstovno rudarjenje s Twitter widgetom
 - Napovedovanje avtorja
-- Pregled podatkov v času (nadaljevanje)
+- Odkrivanje tem v besedilu
+- Pregled podatkov v času (nadaljevanje) ter na mapi
 
 
 **Mreže**
@@ -67,3 +68,38 @@ Kot smo že večkrat omenili, računalnik mora besede pretvoriti v številke, da
 
 
 ![](http://i.imgur.com/aJrND5d.png)
+
+
+**Odkrivanje tem**
+
+Včasih bi raje kot prebrali vsa besedila zgolj vedeli kakšne teme le-ta obravnavajo. V ta namen lahko recikliramo začetni del zgornje sheme. Torej pridobimo nekaj tvitov s pomočjo Twitter widgeta ter jih poljubno predobdelamo. Nato pa izhod povežemo v widget za odkrivanje tem (ang. Topic Modelling). Ta bo besede poizkušal porazdeliti v skupine tako, da vsaka skupina predstavlja smiselno zaključeno enoto ali temo. Tema ni tako nič drugega kot skupina zanjo značilnih besed. V desnem seznamu temo izberemo s klikom nanjo. Celotna shema skupaj z widget za odkrivanje tem zgleda takole:
+
+![](http://i.imgur.com/tTGftMP.png)
+
+Izbrano temo bo widget poslal na izhod, tega pa za enostavnejše pregledovanje povežimo v oblak besed. Lahko uganete o čem govori tale?
+
+![](http://i.imgur.com/CWRXxDf.png)
+
+
+**Popluarnost skozi čas**
+
+Twitter widget nam poleg vsebine tvita pove tudi, koliko ljudem je tvit všeč. Z uporabo časnovnih vrst, ki smo jih že spoznali, lahko tako ugotavljamo kako popularni so uporabniki Twitterja. Spet začnimo s Twitter widgetom. Poiščimo zgolj tvite nekega uporabnika ter pazimo, da v polju `Text Includes` obkljukamo število lajkov in retweetov. Izhod povežemo v widget As Timeseries, da tabelo pretvorimo v časovno vrsto. Vrsto nato pošljemo najprej skozi Aggregate, ki bo za vsak dan seštel število lajkov, ter jo prikažemo z widgetom Line Chart. Vidimo, da je naš avtor iz dneva v dan bolj priljubljen:
+
+![](http://i.imgur.com/JXOfZM6.png)
+
+Vse lepo in prav, vendar opazovanje enaga samega uporabnika ni prav preveč zanimivo. Veliko bolj zanimivo bi bilo primerjati dva, ali pa tri. Pojdimo v Twitter widget, dodajmo še kakšnega avtorja in ponovno poiščimo tvite. Ker želimo gledati več vrst, vsi lajki pa so v istem stolpcu, jih moramo najprej ločiti v več stolpcev — za vsakega avtorja rabimo ločen stolpec. Ampak, saj to pa že znamo! Se še spomnimo widgeta Feature Constructor? Podatke iz Twitteja peljimo skozi Feature Constructor, kjer naredimo dodatne stolpce. Vse ostalo je nato enako, torej najprej As Timeseries, nato Aggregate ter Line Chart na koncu. Kaj vidimo?
+
+![](http://i.imgur.com/oxrCOvl.png)
+
+Očitno je Donald v zadnjem tednu bolj popularen kot Hillary. 
+
+
+**GeoMap**
+
+Twitter je zgolj eden izmed widgetov, ki lahko pridobiva podatke. Obstajajo še drugi. Naprimer NY Times zna prenesti novice znanega časnika. Spet se moramo najprej [registrirati](https://developer.nytimes.com/signup). V polje Query vnesemo nekaj kar nas zanima, izberemo časovne omejitve ter prenesemo dokumente. Vsak dokument vsebuje, poleg vsebine, naslova ter ostalih stvari, tudi podatke o državah, ki jih novica omenja. Če nas torej zanima, katere države se pojavljajo prenešenih novicah bi to lahko opazovali s pregledovalnikom dokumentov (Corpus Viewer). Ampak to ni kaj preveč zabavno. Poglejmo jih raje na zemljevidu. Izhod NY Times widgeta povežimo v GeoMap. Opazimo kakšno zanimivo lastnost?
+
+![](http://i.imgur.com/Zy5EbDf.png)
+
+
+
+
